@@ -1,0 +1,28 @@
+{
+  "name": "iplacex-cine-api-rodrigo_barrera",
+  "version": "1.0.0",
+  "description": "API REST Express para administración de películas favoritas de empleados de IPLACEX",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "keywords": [
+    "iplacex",
+    "api-rest",
+    "express",
+    "node",
+    "mongodb",
+    "render"
+  ],
+  "author": "Rodrigo Barrera",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0"
+  }
+}
